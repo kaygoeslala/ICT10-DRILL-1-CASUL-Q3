@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drill 1 - Cool Version</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #ffe6f0, #fff7e6);
+            min-height: 100vh;
+            margin: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.95);
+            width: 380px;
+            padding: 36px 28px;
+            border-radius: 22px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.18);
+            border: 1px solid rgba(255,182,193,0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.22);
+        }
+
+        h2 {
+            text-align: center;
+            color: hotpink;
+            font-weight: 700;
+            margin-bottom: 28px;
+            letter-spacing: 1px;
+        }
+
+        .field {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 14px;
+            color: palevioletred;
+            letter-spacing: 0.5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 14px;
+            border: 1px solid #e5c8d6;
+            font-size: 15px;
+            outline: none;
+            background-color: #fff;
+            transition: all 0.2s ease;
+        }
+
+        input:focus {
+            border-color: hotpink;
+            box-shadow: 0 0 8px rgba(255,105,180,0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 12px;
+            border-radius: 16px;
+            border: none;
+            background: linear-gradient(135deg, #e0f7ff, #ffe6f0);
+            color: plum;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #ffb6c1, #ff8fcf);
+            color: white;
+        }
+
+        .output {
+            margin-top: 26px;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .output p {
+            margin: 6px 0;
+        }
+
+        #average,
+        #result {
+            font-weight: 600;
+            color: palevioletred;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Simple Average Calculator</h2>
+
+        <div class="field">
+            <label for="score1">Score 1</label>
+            <input id="score1" type="text">
+        </div>
+
+        <div class="field">
+            <label for="score2">Score 2</label>
+            <input id="score2" type="text">
+        </div>
+
+        <button py-click="compute_average">Compute</button>
+
+        <div class="output">
+            <p>Average: <span id="average"></span></p>
+            <p>Passed: <span id="result"></span></p>
+        </div>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
+
+
+
+
+
